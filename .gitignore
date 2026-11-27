@@ -1,0 +1,16 @@
+# Dados: a base (Online Retail II, UCI) não é versionada. Coloque o CSV em dados/ para rodar.
+dados/
+*.csv
+
+# Materiais da disciplina e arquivos de outros projetos
+Projeto2_Enunciado.docx
+Projeto2_Lancamento_Mineracao.pptx
+Projeto2_notebook_inicial.ipynb
+MEMORIA_v2.md
+
+# Pacote de entrega (gerado a partir do notebook e do PDF)
+*.zip
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
